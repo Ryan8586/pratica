@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projeto Prático 03 - SPA (JS Avançado)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <img src="images/logo.svg" alt="logo" class="logo" />
+    <h1>Projeto Prático 03 - SPA</h1>
+    <nav>
+      <a href="#/" data-link>Home</a>
+      <a href="#/form" data-link>Formulário</a>
+      <a href="#/about" data-link>Sobre</a>
+    </nav>
+  </header>
+
+  <main id="app" class="app-container" aria-live="polite">
+    <!-- Conteúdo injetado pela SPA -->
+  </main>
+
+  <footer class="site-footer">
+    <small>Projeto Prático 03 — Exemplo de SPA modular em JavaScript</small>
+  </footer>
+
+  <!-- Main module -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
